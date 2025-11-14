@@ -1,0 +1,21 @@
+{
+  "name": "fullstack-assessment",
+  "version": "1.0.0",
+  "description": "Fullstack Developer Assessment - Angular, Node.js, PostgreSQL",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\" \"npm run website\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "website": "cd website && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install && cd ../website && npm install",
+    "build": "cd client && npm run build && cd ../website && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["angular", "nodejs", "postgresql", "crud", "fullstack"],
+  "author": "Candidate",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
